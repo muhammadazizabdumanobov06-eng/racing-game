@@ -1,0 +1,14 @@
+{
+  "name": "apex-multiplayer-racing",
+  "version": "1.0.0",
+  "description": "3D Multiplayer Racing Game with Three.js and Socket.IO",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
